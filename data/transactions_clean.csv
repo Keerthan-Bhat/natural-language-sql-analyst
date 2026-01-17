@@ -1,0 +1,471 @@
+transaction_id,customer_id,age,country,product_category,purchase_amount,payment_method,transaction_date
+37,943,21,France,Toys,474.1,Credit Card,2024-10-06
+120,943,68,Mexico,Toys,33.35,UPI,2024-12-09
+174,943,22,India,Grocery,154.34,Debit Card,2023-07-07
+175,943,49,France,Electronics,878.48,Cash on Delivery,2024-04-24
+178,943,69,Mexico,Home & Kitchen,657.08,Credit Card,2024-05-11
+194,943,31,Japan,Clothing,738.72,Credit Card,2024-03-27
+233,943,28,USA,Toys,483.59,Credit Card,2023-09-18
+287,943,60,UK,Books,334.92,Debit Card,2023-05-01
+321,943,53,Australia,Sports,481.06,Credit Card,2024-10-11
+455,943,38,Japan,Sports,409.71,UPI,2024-08-15
+583,943,52,India,Beauty,22.5,PayPal,2023-11-28
+589,943,34,Japan,Home & Kitchen,870.73,UPI,2023-05-17
+621,943,69,Australia,Clothing,681.12,UPI,2025-03-06
+659,943,58,Australia,Clothing,610.67,Cash on Delivery,2024-12-23
+839,943,40,Mexico,Electronics,134.29,UPI,2024-12-13
+858,943,56,Mexico,Beauty,811.63,Net Banking,2024-10-19
+1197,943,65,Canada,Electronics,257.39,Net Banking,2024-12-09
+1425,943,64,India,Sports,209.68,UPI,2023-08-22
+1553,943,20,Germany,Clothing,338.63,Cash on Delivery,2023-12-14
+1611,943,33,Brazil,Books,797.77,Net Banking,2024-08-20
+1999,943,37,Japan,Toys,501.56,Cash on Delivery,2024-03-18
+2073,943,44,Australia,Toys,867.78,Net Banking,2024-04-06
+2273,943,33,France,Home & Kitchen,886.24,Credit Card,2023-09-12
+2292,943,53,Japan,Grocery,783.92,Debit Card,2023-08-29
+2411,943,31,Mexico,Books,750.39,Cash on Delivery,2023-12-09
+2413,943,20,France,Beauty,494.37,Cash on Delivery,2023-06-03
+2434,943,61,Brazil,Clothing,644.76,Debit Card,2023-12-06
+2450,943,56,UK,Toys,348.44,Debit Card,2023-09-08
+2692,943,39,USA,Beauty,796.08,Cash on Delivery,2024-11-18
+2710,943,29,Australia,Home & Kitchen,353.29,Cash on Delivery,2024-10-28
+2940,943,68,India,Grocery,756.48,PayPal,2024-11-09
+2965,943,63,Canada,Grocery,820.2,Debit Card,2024-08-23
+2975,943,41,Canada,Beauty,542.25,UPI,2023-11-28
+3019,943,18,France,Clothing,813.12,PayPal,2023-04-02
+3101,943,36,Mexico,Home & Kitchen,155.8,Debit Card,2023-06-22
+3141,943,63,Japan,Books,369.5,Cash on Delivery,2024-02-15
+3322,943,54,Australia,Electronics,637.48,Net Banking,2024-06-06
+3544,943,67,Australia,Home & Kitchen,360.72,UPI,2023-07-24
+3673,943,49,Germany,Sports,239.37,Debit Card,2023-05-06
+3705,943,42,Mexico,Home & Kitchen,587.98,Net Banking,2024-03-24
+3719,943,39,USA,Beauty,206.87,Net Banking,2023-08-28
+3730,943,27,Germany,Toys,779.02,PayPal,2024-11-02
+3762,943,32,USA,Beauty,738.29,Net Banking,2024-10-11
+3816,943,32,Germany,Clothing,936.96,Net Banking,2024-01-30
+3874,943,49,France,Home & Kitchen,680.77,PayPal,2024-01-20
+4194,943,56,Australia,Clothing,201.64,Net Banking,2024-05-09
+4208,943,33,Germany,Clothing,254.76,Debit Card,2023-06-06
+4291,943,47,India,Beauty,773.14,Cash on Delivery,2024-11-05
+4364,943,34,Mexico,Clothing,71.16,Debit Card,2023-10-15
+4469,943,33,Australia,Books,56.63,Debit Card,2023-05-22
+4690,943,41,Brazil,Clothing,54.64,PayPal,2024-08-10
+4762,943,26,Brazil,Home & Kitchen,415.96,Net Banking,2024-04-17
+4816,943,25,Japan,Beauty,656.52,Net Banking,2023-08-30
+4844,943,38,Brazil,Home & Kitchen,772.56,Debit Card,2024-09-03
+4853,943,30,Brazil,Grocery,167.9,Debit Card,2023-04-04
+4894,943,51,Brazil,Clothing,920.43,Debit Card,2024-06-19
+5037,943,44,France,Sports,545.74,Credit Card,2024-02-26
+5361,943,38,Brazil,Books,57.87,Cash on Delivery,2024-06-17
+5419,943,21,Mexico,Beauty,336.78,Net Banking,2023-09-30
+5483,943,49,Australia,Electronics,744.36,Cash on Delivery,2024-01-27
+5501,943,28,Brazil,Beauty,51.04,PayPal,2023-11-06
+5608,943,49,UK,Clothing,128.03,UPI,2024-05-01
+5662,943,53,USA,Electronics,618.76,UPI,2023-05-08
+5734,943,69,India,Home & Kitchen,795.02,Net Banking,2024-02-06
+5897,943,20,UK,Toys,321.33,UPI,2024-01-31
+5902,943,46,Mexico,Sports,141.23,Credit Card,2023-07-19
+6252,943,30,India,Beauty,272.57,UPI,2023-08-13
+6321,943,26,USA,Beauty,74.18,Cash on Delivery,2024-05-31
+6353,943,23,Brazil,Books,602.99,UPI,2023-12-31
+6373,943,57,Brazil,Sports,975.59,PayPal,2023-05-26
+6389,943,31,Germany,Clothing,446.53,Cash on Delivery,2023-07-22
+6401,943,67,UK,Clothing,901.54,Debit Card,2024-05-05
+6549,943,62,Germany,Home & Kitchen,251.18,UPI,2023-08-24
+6780,943,33,France,Home & Kitchen,73.3,Credit Card,2024-04-09
+6823,943,61,India,Grocery,158.8,Net Banking,2023-07-15
+6867,943,44,USA,Toys,204.53,Debit Card,2023-07-13
+7291,943,51,France,Clothing,936.67,Cash on Delivery,2024-07-18
+7556,943,42,UK,Beauty,612.47,Debit Card,2023-12-02
+7586,943,65,India,Toys,825.72,Debit Card,2024-09-27
+7843,943,42,USA,Grocery,127.3,Credit Card,2023-07-21
+8275,943,32,India,Electronics,79.02,Net Banking,2023-09-09
+8514,943,46,UK,Grocery,778.25,PayPal,2023-12-26
+8547,943,65,India,Sports,265.73,PayPal,2024-09-13
+8579,943,45,France,Clothing,877.32,Cash on Delivery,2023-04-06
+8604,943,49,Australia,Home & Kitchen,497.84,Credit Card,2024-01-20
+8674,943,36,France,Clothing,297.04,Debit Card,2023-09-25
+8686,943,50,Japan,Toys,614.63,Debit Card,2025-01-21
+8704,943,69,Mexico,Grocery,597.26,Debit Card,2023-10-17
+8970,943,35,Germany,Grocery,176.02,PayPal,2024-03-20
+9043,943,50,Germany,Electronics,324.49,UPI,2023-10-29
+9380,943,53,Brazil,Clothing,181.22,Cash on Delivery,2023-11-30
+9516,943,37,USA,Toys,779.18,UPI,2023-05-12
+9569,943,28,Germany,Beauty,238.36,Cash on Delivery,2023-11-24
+9697,943,67,France,Beauty,211.43,PayPal,2023-12-31
+9786,943,34,Brazil,Books,453.57,Cash on Delivery,2025-01-09
+9830,943,40,Brazil,Sports,522.84,UPI,2023-12-12
+9945,943,65,Germany,Electronics,54.72,Net Banking,2023-11-08
+10035,943,27,Brazil,Grocery,616.06,PayPal,2024-08-18
+10117,943,41,France,Toys,615.52,Net Banking,2023-12-06
+10129,943,41,USA,Grocery,130.52,Cash on Delivery,2023-09-30
+10154,943,41,France,Clothing,646.32,Cash on Delivery,2023-11-27
+10441,943,53,France,Sports,179.65,UPI,2023-06-21
+10530,943,36,France,Grocery,26.98,PayPal,2023-09-12
+10541,943,69,Brazil,Sports,726.62,Cash on Delivery,2023-10-04
+10607,943,18,UK,Electronics,877.52,PayPal,2024-04-13
+10779,943,48,USA,Electronics,368.21,UPI,2024-03-20
+10827,943,18,India,Toys,836.16,Credit Card,2024-02-12
+10926,943,32,USA,Home & Kitchen,408.29,UPI,2024-07-21
+11007,943,42,Germany,Grocery,444.38,Credit Card,2024-01-02
+11343,943,70,India,Electronics,233.22,Debit Card,2023-05-05
+11382,943,34,Japan,Grocery,429.71,PayPal,2023-04-04
+11489,943,26,Australia,Grocery,968.8,PayPal,2023-10-11
+11512,943,57,Germany,Beauty,187.45,UPI,2024-10-24
+11580,943,21,France,Toys,738.07,Net Banking,2024-12-08
+11582,943,64,Mexico,Beauty,351.18,PayPal,2024-06-10
+11677,943,50,Canada,Sports,180.94,PayPal,2024-07-02
+11877,943,53,Brazil,Books,685.92,Credit Card,2024-11-20
+11879,943,63,Mexico,Grocery,632.72,UPI,2023-12-14
+11927,943,42,Brazil,Clothing,958.59,Credit Card,2024-01-05
+11972,943,28,Australia,Electronics,921.34,Credit Card,2023-09-06
+12045,943,25,India,Grocery,287.54,Net Banking,2023-05-02
+12138,943,23,Australia,Books,764.95,Credit Card,2024-03-21
+12541,943,37,Australia,Toys,717.84,Net Banking,2023-03-21
+12586,943,31,Canada,Sports,621.81,Credit Card,2024-10-03
+12705,943,25,India,Books,248.81,Debit Card,2024-01-17
+12724,943,20,India,Sports,669.93,Credit Card,2023-05-30
+12780,943,21,UK,Clothing,546.75,Debit Card,2024-07-05
+12811,943,19,Australia,Electronics,955.28,Cash on Delivery,2024-01-26
+12813,943,67,Japan,Books,83.67,PayPal,2023-07-05
+12856,943,66,Australia,Grocery,107.33,Debit Card,2024-07-26
+12944,943,22,Brazil,Beauty,219.61,Net Banking,2024-03-27
+13040,943,36,UK,Books,211.73,UPI,2024-03-25
+13409,943,53,Germany,Electronics,898.68,Net Banking,2023-07-20
+13547,943,24,India,Books,638.12,UPI,2024-01-18
+13716,943,37,Mexico,Toys,954.92,Credit Card,2024-01-07
+13773,943,62,India,Books,365.17,UPI,2023-12-18
+13940,943,25,Germany,Grocery,7.12,UPI,2025-03-08
+14082,943,28,USA,Clothing,898.54,UPI,2024-05-27
+14294,943,22,Australia,Toys,322.25,Debit Card,2024-08-17
+14421,943,60,Brazil,Home & Kitchen,555.31,Debit Card,2023-10-11
+14622,943,22,Mexico,Clothing,182.14,Net Banking,2023-09-04
+14661,943,18,UK,Sports,240.89,Cash on Delivery,2023-04-02
+14672,943,30,Germany,Beauty,676.97,Cash on Delivery,2023-11-26
+14687,943,31,Canada,Sports,69.5,Cash on Delivery,2024-03-17
+14726,943,45,Mexico,Sports,960.25,Debit Card,2024-07-11
+15027,943,55,Australia,Beauty,868.69,PayPal,2024-04-24
+15101,943,62,India,Books,125.51,PayPal,2023-07-30
+15161,943,43,Australia,Books,95.42,Credit Card,2024-02-02
+15275,943,46,Japan,Books,845.94,PayPal,2024-11-12
+15293,943,27,Mexico,Home & Kitchen,764.04,Credit Card,2023-06-19
+15360,943,31,Japan,Home & Kitchen,202.62,Net Banking,2024-01-30
+15388,943,69,Germany,Clothing,193.05,PayPal,2024-06-28
+15443,943,47,Japan,Books,65.33,Cash on Delivery,2023-10-22
+15471,943,53,India,Beauty,964.39,Credit Card,2024-01-09
+15484,943,60,Germany,Sports,461.94,Net Banking,2024-03-14
+15575,943,19,France,Books,886.64,Cash on Delivery,2024-04-29
+15727,943,55,France,Electronics,895.22,PayPal,2025-01-25
+15954,943,59,UK,Grocery,750.03,UPI,2024-10-23
+15995,943,35,Brazil,Sports,130.97,UPI,2023-07-15
+15996,943,62,UK,Toys,908.18,PayPal,2023-06-29
+16160,943,20,Mexico,Beauty,312.82,Cash on Delivery,2024-03-22
+16229,943,67,France,Grocery,944.29,PayPal,2023-05-24
+16407,943,33,USA,Home & Kitchen,444.99,Cash on Delivery,2024-03-21
+16436,943,65,Australia,Home & Kitchen,851.66,Cash on Delivery,2024-03-08
+16491,943,18,Japan,Beauty,367.3,Net Banking,2023-10-28
+16532,943,69,Australia,Toys,448.91,Debit Card,2023-07-30
+16686,943,31,Mexico,Electronics,133.09,Credit Card,2024-12-06
+16900,943,44,Canada,Beauty,757.21,UPI,2023-10-30
+16920,943,68,Mexico,Toys,727.01,Credit Card,2024-05-08
+16924,943,65,Canada,Sports,778.3,Cash on Delivery,2024-07-28
+17183,943,29,Mexico,Clothing,834.56,PayPal,2024-01-20
+17262,943,37,India,Clothing,858.78,Debit Card,2024-03-13
+17306,943,45,USA,Clothing,168.8,Credit Card,2024-01-05
+17441,943,67,Mexico,Beauty,81.31,Cash on Delivery,2023-10-27
+17471,943,39,Germany,Clothing,44.94,Net Banking,2023-11-11
+17495,943,43,Japan,Sports,625.15,Net Banking,2024-02-16
+17574,943,47,Canada,Sports,588.79,UPI,2024-03-01
+17750,943,54,UK,Grocery,360.08,Debit Card,2024-12-15
+17827,943,33,Brazil,Home & Kitchen,59.02,UPI,2024-09-30
+17983,943,26,Australia,Electronics,969.35,Credit Card,2024-11-24
+17992,943,56,UK,Toys,766.31,Net Banking,2023-04-09
+18011,943,54,Germany,Clothing,576.38,UPI,2023-10-28
+18073,943,42,Japan,Grocery,288.98,Credit Card,2024-12-01
+18348,943,27,India,Electronics,993.38,Credit Card,2024-06-21
+18512,943,62,Canada,Home & Kitchen,146.28,Credit Card,2023-09-28
+18641,943,66,Australia,Books,165.12,Credit Card,2023-10-19
+18696,943,44,India,Books,625.84,Debit Card,2023-11-02
+18779,943,20,Germany,Clothing,774.83,Debit Card,2023-09-01
+18963,943,52,Germany,Books,40.65,Debit Card,2023-10-23
+18992,943,33,Japan,Electronics,242.82,Credit Card,2025-03-06
+19182,943,54,UK,Home & Kitchen,988.82,PayPal,2023-12-21
+19232,943,62,Japan,Clothing,996.77,Debit Card,2024-05-07
+19307,943,38,Mexico,Home & Kitchen,33.01,UPI,2024-12-20
+19416,943,62,Germany,Home & Kitchen,878.88,Net Banking,2023-08-23
+19558,943,18,India,Home & Kitchen,379.69,PayPal,2024-10-20
+19671,943,67,Germany,Electronics,574.32,PayPal,2023-04-09
+19886,943,30,Australia,Electronics,121.17,Credit Card,2023-11-18
+19915,943,55,Australia,Electronics,608.91,Credit Card,2024-11-30
+19953,943,66,USA,Clothing,773.52,Credit Card,2024-04-29
+19965,943,51,Australia,Books,424.28,PayPal,2024-07-15
+20274,943,47,Japan,Beauty,151.11,UPI,2023-07-08
+20335,943,67,Mexico,Electronics,162.96,Net Banking,2023-06-19
+20373,943,54,Brazil,Beauty,972.82,PayPal,2023-05-25
+20940,943,23,USA,Books,773.77,Credit Card,2025-01-05
+20943,943,70,UK,Beauty,611.46,UPI,2025-01-13
+21023,943,46,France,Home & Kitchen,407.61,Credit Card,2024-11-16
+21035,943,68,Japan,Home & Kitchen,31.51,Net Banking,2024-04-18
+21050,943,46,Canada,Beauty,962.63,PayPal,2025-02-21
+21055,943,29,Germany,Books,71.78,Net Banking,2023-11-22
+21087,943,59,India,Grocery,460.71,Cash on Delivery,2024-12-10
+21340,943,50,India,Books,210.75,Credit Card,2024-11-24
+21348,943,36,Australia,Grocery,897.6,UPI,2024-02-17
+21358,943,42,Australia,Sports,80.18,Cash on Delivery,2023-11-26
+21452,943,54,Brazil,Grocery,348.44,Net Banking,2023-08-03
+21459,943,30,Japan,Home & Kitchen,557.19,Net Banking,2023-05-07
+21605,943,61,Japan,Grocery,400.89,Net Banking,2023-08-29
+21658,943,19,Australia,Beauty,868.59,Cash on Delivery,2024-10-10
+21713,943,48,Canada,Beauty,710.38,PayPal,2023-10-15
+21924,943,56,Canada,Grocery,272.67,Credit Card,2023-03-20
+21931,943,62,India,Home & Kitchen,23.67,Cash on Delivery,2024-06-11
+21967,943,65,Mexico,Electronics,909.04,Credit Card,2023-09-24
+21981,943,29,Australia,Books,410.11,Debit Card,2023-11-24
+21999,943,21,India,Sports,739.55,Net Banking,2023-11-16
+22223,943,68,Japan,Books,672.63,Cash on Delivery,2023-06-13
+22407,943,35,USA,Beauty,676.94,Cash on Delivery,2023-03-21
+22420,943,27,Brazil,Grocery,777.68,Net Banking,2024-11-27
+22533,943,66,Japan,Sports,109.25,PayPal,2024-08-06
+22733,943,70,France,Grocery,731.18,PayPal,2024-07-30
+22881,943,57,Mexico,Clothing,368.48,PayPal,2025-02-10
+23102,943,52,India,Toys,773.77,Cash on Delivery,2023-11-30
+23457,943,61,UK,Books,48.91,Cash on Delivery,2023-03-21
+23702,943,57,Japan,Beauty,79.3,PayPal,2023-04-06
+23758,943,27,USA,Books,536.21,Cash on Delivery,2024-11-15
+23761,943,56,India,Toys,766.85,Cash on Delivery,2023-05-08
+23908,943,46,UK,Home & Kitchen,725.69,UPI,2023-08-03
+24011,943,46,Canada,Grocery,312.43,Cash on Delivery,2024-10-22
+24053,943,29,Canada,Electronics,441.41,Debit Card,2023-11-19
+24080,943,62,Brazil,Sports,345.39,Debit Card,2024-09-07
+24155,943,51,Canada,Beauty,659.02,Net Banking,2023-04-20
+24168,943,41,India,Clothing,216.37,Credit Card,2024-07-25
+24334,943,39,UK,Home & Kitchen,254.01,Credit Card,2024-08-05
+25122,943,47,UK,Electronics,994.36,Cash on Delivery,2024-05-06
+25271,943,65,Brazil,Home & Kitchen,218.25,PayPal,2023-10-11
+25423,943,51,Japan,Grocery,370.88,Net Banking,2024-08-17
+25532,943,27,USA,Sports,810.08,UPI,2023-12-04
+25727,943,39,USA,Electronics,717.49,Net Banking,2024-01-05
+25779,943,31,Mexico,Clothing,450.31,Cash on Delivery,2023-10-07
+25904,943,47,UK,Home & Kitchen,839.63,Net Banking,2023-08-09
+25933,943,51,Mexico,Clothing,101.86,UPI,2024-02-11
+25998,943,21,France,Toys,752.61,UPI,2024-05-11
+26086,943,69,UK,Grocery,959.6,Credit Card,2024-11-13
+26751,943,51,Australia,Clothing,638.07,Debit Card,2023-03-31
+27001,943,42,Germany,Books,111.67,Cash on Delivery,2024-11-07
+27109,943,23,France,Clothing,959.49,Debit Card,2023-11-17
+27158,943,58,Mexico,Home & Kitchen,762.58,Credit Card,2024-12-28
+27223,943,52,Australia,Toys,479.69,UPI,2023-08-25
+27255,943,26,Germany,Sports,131.01,PayPal,2023-04-29
+27349,943,64,USA,Toys,267.82,PayPal,2024-12-14
+27366,943,65,Germany,Toys,144.66,Credit Card,2024-11-19
+27431,943,51,France,Sports,118.09,Cash on Delivery,2023-07-12
+27487,943,59,USA,Sports,799.8,Credit Card,2025-01-06
+27786,943,52,Germany,Electronics,760.84,UPI,2023-06-27
+27787,943,32,Brazil,Home & Kitchen,737.48,Credit Card,2023-05-14
+27820,943,68,Australia,Beauty,126.8,Net Banking,2025-02-04
+27868,943,32,India,Toys,956.89,Credit Card,2023-08-29
+27936,943,36,Canada,Books,503.25,Net Banking,2024-08-14
+27948,943,27,Brazil,Toys,652.22,Cash on Delivery,2023-07-07
+28033,943,60,USA,Grocery,481.2,Net Banking,2023-08-08
+28101,943,42,Mexico,Grocery,384.43,UPI,2024-09-05
+28163,943,54,India,Toys,630.91,Credit Card,2024-03-02
+28208,943,69,Japan,Home & Kitchen,586.47,Net Banking,2023-11-10
+28277,943,19,Canada,Beauty,740.49,Debit Card,2023-03-12
+28285,943,20,India,Grocery,178.51,PayPal,2023-10-05
+28393,943,62,Mexico,Beauty,752.52,Net Banking,2024-10-02
+28396,943,64,UK,Sports,875.88,Cash on Delivery,2023-04-10
+28511,943,34,UK,Grocery,760.28,Debit Card,2025-02-13
+28531,943,20,Australia,Sports,165.92,Debit Card,2024-01-10
+28563,943,29,Japan,Books,887.07,Net Banking,2023-11-30
+28721,943,19,Mexico,Home & Kitchen,835.6,PayPal,2023-05-23
+28883,943,26,France,Clothing,467.16,Net Banking,2025-02-16
+29032,943,51,India,Clothing,381.15,Credit Card,2024-10-09
+29241,943,66,Japan,Toys,824.77,Net Banking,2024-10-10
+29403,943,70,Japan,Grocery,734.73,Net Banking,2023-09-25
+29498,943,62,UK,Beauty,842.53,Cash on Delivery,2023-08-24
+29639,943,43,Australia,Beauty,710.64,UPI,2023-09-05
+29650,943,31,Canada,Grocery,799.32,Credit Card,2024-03-06
+29709,943,59,UK,Toys,677.04,Cash on Delivery,2023-08-14
+29713,943,18,Brazil,Books,765.79,Debit Card,2023-09-25
+29930,943,55,UK,Books,168.44,Debit Card,2024-05-12
+29959,943,70,Japan,Clothing,917.1,PayPal,2024-10-28
+30123,943,47,France,Toys,595.71,UPI,2023-07-23
+30138,943,64,Mexico,Sports,188.34,PayPal,2024-10-21
+30216,943,61,France,Clothing,77.27,Credit Card,2024-11-17
+30218,943,53,Australia,Books,827.92,Net Banking,2023-12-05
+30229,943,55,Mexico,Toys,438.76,Credit Card,2024-06-26
+30322,943,26,Canada,Beauty,675.07,PayPal,2025-01-10
+30373,943,66,Germany,Books,324.49,Debit Card,2025-02-02
+30468,943,58,Germany,Electronics,458.52,PayPal,2024-10-27
+30508,943,58,Mexico,Home & Kitchen,449.7,Net Banking,2023-11-20
+31110,943,38,India,Electronics,832.74,UPI,2023-10-27
+31237,943,23,Canada,Home & Kitchen,875.35,Net Banking,2024-08-08
+31284,943,42,Canada,Sports,990.38,PayPal,2023-05-19
+31337,943,60,Germany,Books,777.9,Credit Card,2024-06-20
+31537,943,47,Brazil,Toys,854.07,Debit Card,2024-11-25
+31541,943,64,Mexico,Home & Kitchen,79.73,Cash on Delivery,2023-11-15
+31928,943,70,Japan,Home & Kitchen,364.12,PayPal,2023-06-23
+32063,943,33,Australia,Toys,791.79,UPI,2024-10-21
+32239,943,62,USA,Sports,570.94,Debit Card,2024-10-17
+32250,943,24,France,Sports,377.94,Credit Card,2024-03-11
+32259,943,67,Japan,Toys,131.71,Credit Card,2023-12-24
+32260,943,22,India,Sports,797.64,Net Banking,2023-10-02
+32334,943,18,Canada,Home & Kitchen,735.62,Cash on Delivery,2023-03-31
+32472,943,33,Australia,Clothing,462.63,Cash on Delivery,2024-06-01
+32575,943,61,USA,Toys,414.42,Net Banking,2023-05-26
+32727,943,60,India,Clothing,594.98,Cash on Delivery,2024-03-19
+32925,943,47,Canada,Grocery,98.78,Net Banking,2023-08-31
+32998,943,38,Mexico,Home & Kitchen,651.39,UPI,2024-02-10
+33450,943,40,Australia,Beauty,773.59,Cash on Delivery,2024-06-22
+33476,943,60,Brazil,Home & Kitchen,786.01,Net Banking,2024-10-19
+33688,943,43,Germany,Clothing,266.71,Net Banking,2023-08-26
+34010,943,63,Brazil,Books,524.16,PayPal,2025-01-08
+34225,943,34,Brazil,Sports,891.46,Net Banking,2025-02-01
+34242,943,28,India,Home & Kitchen,996.55,Credit Card,2024-12-12
+34550,943,20,Canada,Toys,154.93,Debit Card,2024-02-17
+34692,943,69,Canada,Grocery,829.09,UPI,2023-07-21
+34730,943,68,France,Beauty,5.68,Debit Card,2023-08-24
+34807,943,24,Mexico,Electronics,929.35,PayPal,2024-08-10
+34825,943,62,India,Toys,315.98,PayPal,2025-02-24
+34879,943,44,Japan,Electronics,168.91,Debit Card,2025-02-21
+34920,943,59,Germany,Electronics,312.24,Net Banking,2024-04-12
+34927,943,25,France,Books,789.35,Credit Card,2024-07-07
+35195,943,22,Canada,Grocery,827.44,Net Banking,2024-05-18
+35235,943,69,Brazil,Toys,736.74,UPI,2023-07-26
+35306,943,32,Canada,Toys,277.68,Credit Card,2024-06-05
+35520,943,42,USA,Toys,500.37,Net Banking,2025-03-03
+35533,943,30,Australia,Home & Kitchen,828.72,UPI,2023-12-06
+35577,943,33,Australia,Beauty,478.05,UPI,2023-05-06
+35824,943,58,France,Toys,261.38,Cash on Delivery,2023-10-09
+35928,943,46,Brazil,Electronics,952.29,PayPal,2023-09-27
+36054,943,42,USA,Beauty,738.67,UPI,2024-11-27
+36199,943,18,Canada,Electronics,129.54,Cash on Delivery,2023-09-29
+36228,943,51,Australia,Home & Kitchen,59.35,UPI,2025-02-14
+36591,943,40,Japan,Clothing,93.93,Cash on Delivery,2024-01-12
+36649,943,35,Australia,Clothing,308.98,UPI,2024-10-21
+36663,943,56,Japan,Books,960.34,Cash on Delivery,2024-09-04
+36692,943,46,Canada,Clothing,560.63,UPI,2024-04-11
+36695,943,33,France,Sports,673.33,UPI,2023-07-18
+36787,943,46,USA,Grocery,366.88,Credit Card,2023-12-10
+36923,943,20,UK,Electronics,344.96,Debit Card,2023-05-29
+36952,943,34,Mexico,Beauty,360.12,PayPal,2023-12-22
+36961,943,21,Brazil,Grocery,388.99,Debit Card,2024-04-22
+36982,943,68,Japan,Books,780.39,Cash on Delivery,2024-05-23
+37056,943,50,Australia,Clothing,903.79,UPI,2023-08-05
+37207,943,58,France,Grocery,829.48,Credit Card,2024-12-12
+37375,943,29,UK,Beauty,92.88,Credit Card,2023-09-05
+37494,943,33,Brazil,Books,489.49,Cash on Delivery,2023-08-31
+37510,943,41,Germany,Beauty,911.08,Credit Card,2024-05-17
+37528,943,42,France,Home & Kitchen,887.96,Debit Card,2024-02-29
+37568,943,25,Australia,Books,512.43,Net Banking,2024-05-14
+37667,943,59,India,Home & Kitchen,192.59,UPI,2024-01-18
+37733,943,57,UK,Beauty,743.39,Debit Card,2023-03-16
+37840,943,55,Japan,Sports,474.12,UPI,2023-04-11
+37945,943,23,Brazil,Home & Kitchen,297.11,Credit Card,2023-03-19
+37983,943,25,UK,Beauty,955.82,Cash on Delivery,2023-12-16
+38030,943,43,Mexico,Toys,126.66,PayPal,2023-04-30
+38221,943,30,UK,Books,387.99,PayPal,2024-04-16
+38277,943,27,UK,Books,606.13,Debit Card,2024-09-10
+38281,943,52,France,Sports,960.84,Cash on Delivery,2023-12-20
+38734,943,69,France,Toys,647.53,Debit Card,2023-03-25
+38842,943,21,India,Sports,436.17,Cash on Delivery,2023-05-14
+38886,943,33,Japan,Books,128.83,UPI,2025-03-03
+39047,943,37,India,Toys,530.21,Debit Card,2024-09-27
+39200,943,35,Japan,Sports,779.33,UPI,2023-11-17
+39291,943,70,Japan,Home & Kitchen,440.14,UPI,2023-09-02
+39484,943,49,USA,Books,893.32,Debit Card,2024-10-23
+40173,943,28,UK,Home & Kitchen,891.14,Credit Card,2023-04-20
+40325,943,27,USA,Beauty,521.17,UPI,2025-01-09
+40364,943,37,Japan,Books,372.0,Net Banking,2023-08-19
+40503,943,50,Brazil,Toys,453.57,Cash on Delivery,2024-11-01
+40507,943,32,UK,Home & Kitchen,77.43,Debit Card,2023-07-11
+40728,943,51,India,Beauty,588.19,Credit Card,2024-04-21
+40737,943,38,India,Clothing,341.03,UPI,2024-12-19
+40797,943,50,USA,Sports,507.0,Debit Card,2024-09-11
+40812,943,49,France,Home & Kitchen,908.38,UPI,2024-02-21
+40973,943,65,USA,Books,253.1,Cash on Delivery,2023-05-10
+41292,943,33,Australia,Beauty,636.05,PayPal,2024-09-07
+41700,943,37,India,Home & Kitchen,939.79,Net Banking,2023-07-16
+41730,943,58,Australia,Beauty,871.82,PayPal,2023-08-18
+41951,943,65,USA,Clothing,65.15,Net Banking,2023-07-16
+42122,943,27,Japan,Grocery,969.11,Net Banking,2023-10-15
+42134,943,24,Japan,Electronics,142.36,Net Banking,2025-03-08
+42237,943,37,UK,Books,862.41,PayPal,2023-04-27
+42388,943,39,Canada,Home & Kitchen,715.91,Cash on Delivery,2024-06-20
+42401,943,28,France,Toys,74.15,Credit Card,2025-03-03
+42447,943,40,India,Home & Kitchen,67.84,Debit Card,2023-09-20
+42597,943,38,Australia,Grocery,747.04,UPI,2023-05-24
+42601,943,35,India,Electronics,407.67,UPI,2024-11-19
+42607,943,49,France,Clothing,26.04,Net Banking,2024-09-19
+42722,943,53,Brazil,Books,588.09,Credit Card,2023-07-28
+42749,943,55,USA,Sports,278.07,Debit Card,2024-02-02
+42842,943,67,UK,Clothing,645.89,Net Banking,2024-09-12
+42868,943,23,France,Toys,850.23,Debit Card,2023-11-19
+42877,943,18,India,Toys,890.68,PayPal,2023-09-25
+42987,943,46,India,Clothing,65.45,PayPal,2023-04-03
+43138,943,56,UK,Electronics,825.01,Credit Card,2024-10-01
+43195,943,50,Canada,Toys,437.02,PayPal,2023-05-17
+43208,943,64,France,Electronics,379.59,Net Banking,2023-12-09
+43659,943,22,Australia,Grocery,755.45,Cash on Delivery,2025-01-04
+43699,943,46,UK,Toys,144.81,Cash on Delivery,2024-06-16
+43709,943,40,Mexico,Beauty,220.29,Net Banking,2025-02-12
+43757,943,29,Germany,Books,161.63,PayPal,2023-03-28
+44109,943,35,Germany,Clothing,375.75,Credit Card,2024-07-24
+44203,943,46,Japan,Grocery,432.95,Credit Card,2023-08-30
+44215,943,45,UK,Electronics,518.1,PayPal,2024-06-18
+44354,943,24,Mexico,Clothing,863.07,Credit Card,2025-02-26
+44637,943,49,India,Beauty,879.57,Cash on Delivery,2023-07-22
+44908,943,49,Japan,Clothing,148.05,PayPal,2024-03-16
+44929,943,28,Japan,Grocery,722.47,Credit Card,2023-04-19
+45051,943,31,Brazil,Clothing,469.58,Debit Card,2024-07-14
+45216,943,56,India,Beauty,497.73,PayPal,2024-04-16
+45239,943,49,UK,Grocery,130.12,UPI,2024-12-22
+45284,943,27,France,Clothing,536.5,Credit Card,2024-06-16
+45384,943,67,Mexico,Beauty,270.29,UPI,2023-05-29
+45403,943,56,Brazil,Toys,219.61,Cash on Delivery,2024-07-24
+45422,943,25,Brazil,Beauty,833.44,UPI,2024-09-20
+45488,943,44,UK,Books,820.71,Credit Card,2024-09-02
+45558,943,46,Japan,Books,807.89,UPI,2024-01-22
+45683,943,52,Japan,Books,919.35,PayPal,2023-06-07
+46036,943,64,Australia,Grocery,593.98,Net Banking,2023-08-27
+46054,943,66,Brazil,Sports,646.13,Debit Card,2023-06-19
+46149,943,19,UK,Grocery,359.67,UPI,2024-01-20
+46581,943,32,France,Toys,855.19,Credit Card,2024-08-07
+46621,943,32,USA,Books,63.3,Cash on Delivery,2023-05-14
+46755,943,20,UK,Toys,507.27,UPI,2024-04-10
+46936,943,52,Canada,Grocery,355.91,Net Banking,2023-11-06
+47055,943,62,Germany,Books,324.06,Debit Card,2024-10-10
+47136,943,25,Germany,Sports,570.55,Credit Card,2023-10-03
+47184,943,26,Japan,Grocery,710.63,Debit Card,2023-08-10
+47205,943,27,USA,Home & Kitchen,549.95,Net Banking,2024-03-05
+47268,943,43,Canada,Electronics,133.98,PayPal,2023-09-14
+47311,943,23,Mexico,Clothing,484.33,Cash on Delivery,2023-07-24
+47399,943,31,Japan,Toys,599.32,Debit Card,2023-12-31
+47449,943,19,France,Books,851.62,PayPal,2024-10-17
+47546,943,20,Japan,Electronics,168.77,Net Banking,2025-01-22
+47569,943,35,Japan,Beauty,456.82,Cash on Delivery,2025-02-15
+47607,943,23,UK,Sports,647.15,Cash on Delivery,2025-02-02
+47626,943,50,UK,Grocery,839.71,Cash on Delivery,2023-08-04
+47749,943,45,Mexico,Grocery,559.6,Cash on Delivery,2023-09-22
+47937,943,59,France,Electronics,543.4,Cash on Delivery,2023-10-30
+48049,943,28,Australia,Toys,338.99,PayPal,2024-08-10
+48101,943,35,USA,Grocery,158.35,Cash on Delivery,2024-03-08
+48242,943,56,Mexico,Toys,393.17,UPI,2023-08-08
+48389,943,52,Canada,Toys,648.67,Debit Card,2023-04-13
+48635,943,65,Canada,Electronics,426.89,Net Banking,2024-04-22
+48676,943,51,India,Toys,931.27,Net Banking,2023-08-07
+48779,943,66,Germany,Home & Kitchen,992.02,Cash on Delivery,2023-07-23
+48854,943,64,Brazil,Clothing,604.24,Net Banking,2024-05-09
+48902,943,53,UK,Books,455.42,Debit Card,2024-01-10
+49043,943,55,France,Home & Kitchen,677.41,Debit Card,2024-12-03
+49288,943,22,USA,Beauty,513.2,PayPal,2023-04-20
+49344,943,68,Germany,Clothing,450.54,Debit Card,2024-08-09
+49469,943,51,UK,Electronics,87.09,Credit Card,2025-02-23
+49487,943,63,Brazil,Sports,950.01,UPI,2025-02-09
+49551,943,51,France,Toys,700.18,Credit Card,2023-05-31
+49688,943,18,Japan,Electronics,358.32,UPI,2024-02-01
+49744,943,44,Japan,Clothing,49.85,Credit Card,2024-05-09
+49803,943,65,Australia,Toys,253.36,UPI,2024-08-26
+49868,943,48,Australia,Clothing,895.05,PayPal,2024-12-31
+49872,943,55,Australia,Toys,780.73,UPI,2023-07-14
+49900,943,38,Germany,Beauty,502.75,PayPal,2023-05-26

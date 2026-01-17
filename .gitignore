@@ -1,0 +1,18 @@
+# Node / Frontend
+node_modules/
+nl-sql-ui/node_modules/
+nl-sql-ui/dist/
+
+# Python / Backend
+__pycache__/
+*.pyc
+
+# Databases
+*.db
+
+# Environment variables
+.env
+
+# OS / Editor files
+.DS_Store
+.vscode/

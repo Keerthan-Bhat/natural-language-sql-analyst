@@ -1,0 +1,6 @@
+- [x] Update App.css with modern dark theme styles (gradients, shadows, spacing)
+- [x] Modify App.jsx structure: add header, main content area, collapsible history sidebar
+- [x] Add loading spinner component
+- [x] Improve table styling with hover effects and better design
+- [x] Ensure responsiveness with media queries
+- [ ] Test the UI improvements
